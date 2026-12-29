@@ -17,7 +17,7 @@ app.get("/health", (req, res) => {
   });
 });
 
-app.get("/mentors", (rementorsq, res) => {
+app.get("/mentors", (req, res) => {
   res.status(200).json([
     {id : 1, name : "John Doe", subject : "Graphs", gender: "Male"},
     {id : 2, name : "Johnny Downy", subject : "Data structures", gender: "Female"}
