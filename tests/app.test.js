@@ -52,5 +52,3 @@ test("GET /mentors returns a list of mentors", async () => {
   assert.equal(mentors.length, 2);
   assert.equal(mentors[0].subject, "Graphs");
 });
-
-

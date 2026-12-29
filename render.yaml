@@ -10,7 +10,7 @@ services:
 
     healthCheckPath: /health
 
-    autoDeployTrigger: off
+    autoDeployTrigger: on
 
     envVars:
       - key: NODE_VERSION
